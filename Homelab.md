@@ -1,8 +1,8 @@
-# Homelab
+# 🏠 My Homelab
 
-My self-hosted setup: Proxmox with a dedicated OpenMediaVault storage VM.
+A small server at home that stores my files and streams my media.
 
-## Architecture
+## 🗺️ How it fits together
 
 ```mermaid
 flowchart TD
@@ -14,15 +14,25 @@ flowchart TD
     POOL --> APPS[Jellyfin and Filebrowser]
 ```
 
-## Design decisions
-- **One owner for the data disks:** the SATA controller is passed through to the storage VM, so the host can't touch the drives.
-- **mergerfs:** combines drives of different sizes into one pool.
-- **NVMe stays with the host:** boot and VM disks are separate from bulk storage.
+## 🧰 The stack
 
-## What I learned
-- A crash during a transfer with passed-through drives corrupted two of them. I rebuilt the design around clear disk ownership.
-- Never let Windows "initialize" a Linux-formatted drive. It overwrites data you may want back.
+| Tool | What it does for me |
+|---|---|
+| **Proxmox** | Runs my virtual machines |
+| **OpenMediaVault** | Manages storage |
+| **mergerfs** | Makes several drives look like one |
+| **Jellyfin** | Streams my media |
+| **Filebrowser** | Browses files from the web |
 
-## Next
-- [ ] Document the setup steps
-- [ ] Add sanitized config files
+## 🤔 Why I built it this way
+- **Only one system touches the data drives:** the storage VM.
+- **Mixed drive sizes are fine:** mergerfs pools them.
+- **System and storage are separate:** VMs live on the NVMe.
+
+## 💡 Lessons learned the hard way
+- A crash during a file transfer corrupted two drives. I redesigned around clear disk ownership.
+- Never let Windows "initialize" a Linux drive. It can overwrite your data.
+
+## 🚧 Next
+- [ ] Write up the setup steps
+- [ ] Share config files (secrets removed)
