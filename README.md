@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm François 👋
 
-<!--
-**paquito22/paquito22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Product Manager / Product Owner with ~10 years in B2B and B2C SaaS.
+Currently at Dynatrace, previously at Exoticca, Triton Digital and BNP Paribas Fortis.
+Based in Barcelona. I work in English, Spanish and French.
 
-Here are some ideas to get you started:
+## What I'm building
+- 🌐 My personal site, built with the help of AI
+- 🗄️ A homelab: Proxmox, NAS storage, Docker, Immich, Jellyfin, etc
+- 🤖 Self-hosted AI experiments: local models, agents and memory
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/francois-ridolfi/) · [Website](URL)
