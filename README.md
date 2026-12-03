@@ -9,4 +9,4 @@ Senior Product Manager / Product Owner with ~10 years in B2B and B2C SaaS, inclu
 
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/francois-ridolfi/) · [Website](URL)
+[LinkedIn](https://www.linkedin.com/in/francois-ridolfi/) · [Website](URL) · [Blog](https://pm-homelab.hashnode.dev/) 
